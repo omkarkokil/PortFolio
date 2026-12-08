@@ -8,7 +8,7 @@ import { Textarea } from "../ui/textarea";
 
 const Contact = () => {
   return (
-    <div id="project" className="my-44 flex justify-center flex-col">
+    <div className="my-44 flex justify-center flex-col">
       <h1
         id="contact"
         className={`${Primary_Font.className} text-2xl   font-bold text-center mb-10`}
@@ -30,15 +30,17 @@ const Contact = () => {
         <form className="md:w-[30%] sm:w-[70%] w-[85%] space-y-4">
           <div className="space-y-2">
             <Label htmlFor="name">Enter your name</Label>
-            <Input type="name" id="name" placeholder="name" />
+            <Input type="text" id="name" name="name" placeholder="name" />
           </div>
           <div className="space-y-2">
-            <Label htmlFor="name">Enter your email</Label>
-            <Input type="name" id="name" placeholder="email" />
+            <Label htmlFor="email">Enter your email</Label>
+            <Input type="email" id="email" name="email" placeholder="email" />
           </div>
           <div className="space-y-2">
-            <Label htmlFor="name">Enter your description</Label>
+            <Label htmlFor="message">Enter your description</Label>
             <Textarea
+              id="message"
+              name="message"
               className="resize-none"
               rows={5}
               placeholder="Type your message here."
