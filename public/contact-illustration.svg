@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Envelope and paper plane illustration">
+  <defs>
+    <linearGradient id="flap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="plane" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="150" r="125" fill="#6366f1" opacity="0.12"/>
+  <circle cx="90" cy="70" r="8" fill="#38bdf8" opacity="0.6"/>
+  <circle cx="330" cy="230" r="10" fill="#818cf8" opacity="0.5"/>
+  <circle cx="320" cy="60" r="5" fill="#6366f1" opacity="0.6"/>
+  <rect x="100" y="120" width="200" height="130" rx="14" fill="#e0e7ff" stroke="#6366f1" stroke-width="4"/>
+  <path d="M100 134 L200 205 L300 134" fill="none" stroke="#6366f1" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M100 134 Q100 120 114 120 L286 120 Q300 120 300 134 L200 205 Z" fill="url(#flap)" opacity="0.9"/>
+  <path d="M100 250 L172 185" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
+  <path d="M300 250 L228 185" stroke="#6366f1" stroke-width="4" stroke-linecap="round"/>
+  <path d="M250 40 L345 78 L290 98 Z" fill="url(#plane)"/>
+  <path d="M290 98 L345 78 L300 130 Z" fill="#4f46e5"/>
+  <path d="M290 98 L300 130 L282 112 Z" fill="#3730a3"/>
+  <path d="M130 80 Q175 60 235 70" fill="none" stroke="#6366f1" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity="0.7"/>
+</svg>
