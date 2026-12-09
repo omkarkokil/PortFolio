@@ -1,4 +1,5 @@
 import { Primary_Font } from "@/app/layout";
+import Image from "next/image";
 import { FaLocationDot } from "react-icons/fa6";
 import { MdEmail } from "react-icons/md";
 import { Button } from "../ui/button";
@@ -15,8 +16,27 @@ const Contact = () => {
       >
         Contact Me
       </h1>
-      <section className="flex  justify-center gap-10">
+      <section className="flex flex-col sm:flex-row items-center sm:items-start justify-center gap-10">
+        {/* Mobile: image above the form (left column is hidden on small screens) */}
+        <Image
+          src="/contact-illustration.svg"
+          alt="Illustration of an envelope and paper plane for contacting Omkar"
+          width={400}
+          height={300}
+          unoptimized
+          className="sm:hidden w-48 h-auto"
+        />
+
         <div className="sm:flex hidden  gap-3  flex-col">
+          {/* Desktop: image at the top of the left column */}
+          <Image
+            src="/contact-illustration.svg"
+            alt="Illustration of an envelope and paper plane for contacting Omkar"
+            width={400}
+            height={300}
+            unoptimized
+            className="w-full max-w-xs h-auto mb-2"
+          />
           <h1>My email</h1>
           <div className="flex dark:bg-[#1e293b] dark:text-white bg-slate-100 text-black p-6 rounded-md  items-center gap-2 ">
             <MdEmail size={22} /> omkarkokil2709@gmail.com
